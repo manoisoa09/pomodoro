@@ -77,9 +77,9 @@ form.addEventListener('submit', (e) => {
 
     if (tasks.length === 0) {
         taskContent.innerHTML = `
-            <tr>
+            <h2>
                 <td colspan="5">Aucune tâche enregistrée</td>
-            </tr>`;
+            </h2>`;
     }
     else {
         taskContent.innerHTML = "";
