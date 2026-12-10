@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/styles.css">
+    <title> POMODORO</title>
+</head>
+
+<body>
+    <div class="contenaire">
+        <div class="side_nav">
+            <div class="logo">
+                <h2><i class="fa-solid fa-apple-whole"></i> POMODORO</h2>
+            </div>
+            <ul class="items_list">
+                <li><a href="index.html"><i class="fas fa-home"></i> Tableau de Bord</a></li>
+                <li><a href="planing.html"><i class="fas fa-calendar-days"></i> Planing Et Timing</a></li>
+                <li><a href="#"><i class="fas fa-bullseye"></i> Focus Mode</a></li>
+                <li><a href="#"><i class="fas fa-chart-line"></i> Bilan du journée</a></li>
+            </ul>
+
+        </div>
+        <main class="content">
+            <div class="toogle_btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="welcoming">
+                <h1 class="title">Bienvenu sur votre POMODORO</h1>
+                <P>
+                    Chaque minute compte. Reste concentré, avance à ton rythme et transforme tes objectifs en réussites
+                    !
+                </P>
+            </div>
+            <div class="resume_card">
+                <div class="card">
+                    <h2><i class="fas fa-bullseye"></i> Objectif du jours</h2>
+                    <p class="counter">
+                        <span id="total-tasks">0</span>
+                        <span>Tâches prévues aujourd'hui</span>
+                    </p>
+                    <p class="card-text">
+                        Objectif personnel à accomplir aujourd'hui.
+                    </p>
+                </div>
+                <div class="card">
+                    <h2><i class="fa-solid fa-chart-simple"></i> Progression de la journée</h2>
+                    <p class="counter">
+                        <span id="completed-tasks">0</span>/<span id="total-progress">0</span>
+                        <span>Terminées</span>
+                    </p>
+                    <p class="card-text" id="progress-text">
+                        0 objectifs réalisés sur 0 prévus.
+                    </p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="assets/app.js" defer></script>
+</body>
+
+</html>
