@@ -16,8 +16,7 @@
             <ul class="items_list">
                 <li><a href="index.html"><i class="fas fa-home"></i> Tableau de Bord</a></li>
                 <li><a href="planing.html"><i class="fas fa-calendar-days"></i> Planing Et Timing</a></li>
-                <li><a href="#"><i class="fas fa-bullseye"></i> Focus Mode</a></li>
-                <li><a href="#"><i class="fas fa-chart-line"></i>  Bilan du journée</a></li>
+                <li><a href="focus.html"><i class="fas fa-bullseye"></i> Focus Mode</a></li>
             </ul>
  
         </div>
@@ -35,7 +34,8 @@
                 <div class="card">
                     <h2><i class="fas fa-bullseye"></i> Objectif du jours</h2>
                     <p class="counter">
-                        0 <span>Taches prevue pour Aujourd'hui</span>
+                    <span id="total-tasks">0</span>
+                    <span>Tâches prévues aujourd'hui</span>
                     </p>
                     <p class="card-text">
                         Objectif personnel à accomplir aujourd'hui.
@@ -44,9 +44,10 @@
                 <div class="card">
                     <h2><i class="fa-solid fa-chart-simple"></i>  Progression de la journée</h2>
                     <p class="counter">
-                        0/0 <span>Terminé</span>
+                        <span id="completed-tasks">0</span>/<span id="total-progress">0</span>
+                        <span>Terminées</span>
                     </p>
-                    <p class="card-text">
+                    <p class="card-text" id="progress-text">
                         0 objectifs réalisés sur 0 prévus.
                     </p>
                 </div>
